@@ -13,3 +13,7 @@
 <br />A few tasks were undertaken in order to practise Python.
 <br />The main goal of these tasks was to extract data from websites and work on it.
 
+## [Python_ETL_OPP](https://github.com/Longwinter93/Python_Projects/tree/main/Python_ETL_OPP)
+<br />A few tasks were undertaken in order to practise Python.
+<br />The main goal of these tasks was to extract csv file from zip file. This csv file is loaded to database using in a JSON format
+
